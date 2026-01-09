@@ -41,3 +41,48 @@ let yaslar = [29, 29, 29];
     Sistemdeki tüm kullanıcılar listelenir
 
 */
+
+let userFirstName = ['Nihat', 'Orhan', 'Furkan'];
+let userLastName = ['Duysak', 'Ekici', 'Özay'];
+let userAge = [29, 29, 29];
+
+let process = Number(prompt("Tercihler ve Numaraları \n\n 1-Kullanıcı Arama \n 2-Kullanıcı Ekleme \n 3-Kullanıcı Silme \n 4-Kullanıcı Güncelleme \n 5-Yeni Yıl Hediyesi \n\n Yapmak İstediğiniz İşlemin Numarasını Giriniz"));
+
+switch (process) {
+  case 1:
+    function userSearch() {
+
+    }
+    break;
+  case 2:
+    function userAdd() {
+
+    }
+    break;
+  case 3:
+    function userDelete() {
+
+    }
+    break;
+  case 4:
+    function userUpdate() {
+
+    }
+    break;
+  case 5:
+    function userNewYearGift() {
+
+    }
+    break;
+  default:
+    alert("Geçersiz İşlem");
+    break;
+}
+
+
+
+
+
+
+
+

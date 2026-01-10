@@ -46,43 +46,40 @@ let userFirstName = ['Nihat', 'Orhan', 'Furkan'];
 let userLastName = ['Duysak', 'Ekici', 'Özay'];
 let userAge = [29, 29, 29];
 
-let process = Number(prompt("Tercihler ve Numaraları \n\n 1-Kullanıcı Arama \n 2-Kullanıcı Ekleme \n 3-Kullanıcı Silme \n 4-Kullanıcı Güncelleme \n 5-Yeni Yıl Hediyesi \n\n Yapmak İstediğiniz İşlemin Numarasını Giriniz"));
+let process = Number(prompt("Tercihler ve Numaraları \n\n 1-Kullanıcı Arama \n 2-Kullanıcı Ekleme \n 3-Kullanıcı Silme \n 4-Kullanıcı Güncelleme \n 5-Yeni Yıl Hediyesi \n 6-Çıkış Yap \n\n Yapmak İstediğiniz İşlemin Numarasını Giriniz"));
 
-switch (process) {
-  case 1:
-    function userSearch() {
-
+while (process) {
+  if (process === 1) {
+    let searchName = prompt("Aranacak İsmi Giriniz");
+    function userSearch(process) {
+      userFirstName.indexOf(process);
+      let foundName = userFirstName.indexOf(userFirstName);
+      console.log(foundName);
     }
-    break;
-  case 2:
-    function userAdd() {
-
+    userSearch(searchName);
+  } else if (process === 2) {
+    let addName = prompt("Eklenecek İsmi Giriniz");
+    function addSearch() {
+      
     }
-    break;
-  case 3:
-    function userDelete() {
-
+    addSearch(searchName);
+  } else if (process === 3) {
+    let deleteName = prompt("Silinecek İsmi Giriniz");
+    function deleteSearch() {
+      
     }
-    break;
-  case 4:
-    function userUpdate() {
-
+    deleteSearch();
+  } else if (process === 4) {
+    let updateName = prompt("Güncellenecek İsmi Giriniz");
+    function addSearch() {
+      
     }
-    break;
-  case 5:
-    function userNewYearGift() {
-
+    updateSearch();
+  }else if (process === 5) {
+    let giftName = prompt("Hediye İçin İsmi Giriniz");
+    function giftSearch() {
+      
     }
-    break;
-  default:
-    alert("Geçersiz İşlem");
-    break;
+    giftSearch();
+  }
 }
-
-
-
-
-
-
-
-

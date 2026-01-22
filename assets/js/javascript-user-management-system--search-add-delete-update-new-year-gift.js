@@ -172,8 +172,8 @@ function usersList() {
   }
 }
 
-search();
-userAdd();
-userDelete();
-userUpdate();
-usersList();
+// search();
+// userAdd();
+// userDelete();
+// userUpdate();
+// usersList();

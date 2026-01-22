@@ -46,40 +46,27 @@ let userFirstName = ['Nihat', 'Orhan', 'Furkan'];
 let userLastName = ['Duysak', 'Ekici', 'Özay'];
 let userAge = [29, 29, 29];
 
-let process = Number(prompt("Tercihler ve Numaraları \n\n 1-Kullanıcı Arama \n 2-Kullanıcı Ekleme \n 3-Kullanıcı Silme \n 4-Kullanıcı Güncelleme \n 5-Yeni Yıl Hediyesi \n 6-Çıkış Yap \n\n Yapmak İstediğiniz İşlemin Numarasını Giriniz"));
+let users = [];
 
+for (let i = 0; i < userFirstName.length; i++) {
+  users.push({
+    firstName: userFirstName[i],
+    lastName: userLastName[i],
+    age: userAge[i],
+  });
+  console.log(users);
+  function userSearch(searchName) {
+    let foundName = firstName.indexOf(searchName);
+    alert(`Aradığınız Kullanıcıya Ait Bilgiler : ${foundName}`);
+  }
+}
 while (process) {
+  let process = Number(prompt("Tercihler ve Numaraları \n\n 1-Kullanıcı Arama \n 2-Kullanıcı Ekleme \n 3-Kullanıcı Silme \n 4-Kullanıcı Güncelleme \n 5-Yeni Yıl Hediyesi \n 6-Çıkış Yap \n\n Yapmak İstediğiniz İşlemin Numarasını Giriniz"));
   if (process === 1) {
-    let searchName = prompt("Aranacak İsmi Giriniz");
-    function userSearch(process) {
-      userFirstName.indexOf(process);
-      let foundName = userFirstName.indexOf(userFirstName);
-      console.log(foundName);
-    }
+    let searchName = prompt("Aranacak İsmi Giriniz").toLowerCase();
     userSearch(searchName);
-  } else if (process === 2) {
-    let addName = prompt("Eklenecek İsmi Giriniz");
-    function addSearch() {
-      
-    }
-    addSearch(searchName);
-  } else if (process === 3) {
-    let deleteName = prompt("Silinecek İsmi Giriniz");
-    function deleteSearch() {
-      
-    }
-    deleteSearch();
-  } else if (process === 4) {
-    let updateName = prompt("Güncellenecek İsmi Giriniz");
-    function addSearch() {
-      
-    }
-    updateSearch();
-  }else if (process === 5) {
-    let giftName = prompt("Hediye İçin İsmi Giriniz");
-    function giftSearch() {
-      
-    }
-    giftSearch();
+    // console.log(searchName);
+  } else if (!(process === 1)) {
+    alert("Aradığınız Kullanıcı Bulunamadı");
   }
 }
